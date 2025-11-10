@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="0F3D09E2-5A4F-3B42-797F-B8DA4CAD38C3" containerWithKeyObject="0E7D9D62-E528-E458-FE49-87B29981B79D" localFKIndex="2E632410-87EE-6AEB-5223-A384C90EF60A" name="mobil_dealer_FK">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>8383BB6D-FDFA-4F5F-E797-51352E905355</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<referredTableLongName>dealer</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>DEA8F284-FDB4-22BC-CA3B-A9202468395A</referredTableID>
+<keyObject>E16F61A2-25F5-ED6D-C4DA-F52DD03965BD</keyObject>
+<referredKeyID>E16F61A2-25F5-ED6D-C4DA-F52DD03965BD</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_dealer</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

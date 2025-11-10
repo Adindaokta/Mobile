@@ -1,0 +1,70 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="46D4D1A4-02F4-E64D-E714-3FBD6B0D241C" name="dealer">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 00:58:29 UTC</createdTime>
+<ownerDesignName>Modul 2</ownerDesignName>
+<engineerTo>
+<item key="63FA4112-6D47-A016-A32C-26828F062E86" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_dealer" id="AA75B58D-27D3-ACC5-C3B9-E8B8D1948C77">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 00:58:42 UTC</createdTime>
+<ownerDesignName>Modul 2</ownerDesignName>
+<engineerTo>
+<item key="63FA4112-6D47-A016-A32C-26828F062E86" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama_dealer" id="97081D60-51A6-CE5D-4E36-7DE79F456055">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 00:58:59 UTC</createdTime>
+<ownerDesignName>Modul 2</ownerDesignName>
+<engineerTo>
+<item key="63FA4112-6D47-A016-A32C-26828F062E86" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="lokasi" id="05ACD498-905E-A63D-69EB-04E067747016">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 00:59:15 UTC</createdTime>
+<ownerDesignName>Modul 2</ownerDesignName>
+<engineerTo>
+<item key="63FA4112-6D47-A016-A32C-26828F062E86" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="26CBF2FA-6C4C-1A8B-6F16-7928B3C305F1" name="dealer PK">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 00:59:28 UTC</createdTime>
+<ownerDesignName>Modul 2</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="63FA4112-6D47-A016-A32C-26828F062E86" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>AA75B58D-27D3-ACC5-C3B9-E8B8D1948C77</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

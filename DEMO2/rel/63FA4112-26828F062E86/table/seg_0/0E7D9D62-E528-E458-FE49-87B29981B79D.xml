@@ -1,0 +1,107 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0E7D9D62-E528-E458-FE49-87B29981B79D" name="mobil">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>79B3883A-4C33-D523-E8E0-A46B680721E3</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_mobil" id="CF03BC89-C77A-8449-DFB5-4B5873761841">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>EFC1DD59-6EE4-F159-01EC-70697D99B5E9</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="seri_mobil" id="C4165ACE-EFB6-A43C-ABE5-958E5827A6A0">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>23A3D423-5168-F3BD-EF65-A73F44669C42</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nama_mobil" id="C8B1F83C-DCE4-278E-75FA-79B35A18E24B">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>851831A2-FAFA-3347-F1E1-704D772B1982</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="jenis_mobil" id="D6F6D818-970F-30BF-790D-8308910E40AD">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>77CF39C6-F5F8-C3C8-4662-136FE4E5A74F</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="jumlah_tersedia" id="2C14B4F9-AD80-2C15-3155-1DA344915E21">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>3A213CE5-A6C3-A10D-E63A-98B78AEE6EDA</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dealer_id_dealer" id="1EA87D20-84F9-3E05-441A-ED488CD7AED9">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>EB53419D-3E62-4D88-0EA3-F2B34DC10C53</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0F3D09E2-5A4F-3B42-797F-B8DA4CAD38C3" referredColumn="D974BDDC-18E4-1BAA-0E14-3073DFD82A49"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1FBE5314-548C-49AF-F456-BB2D7F0AE6E3" name="mobil_PK">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>0B23C471-093F-1253-0EFD-2F7899859DEA</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CF03BC89-C77A-8449-DFB5-4B5873761841"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2E632410-87EE-6AEB-5223-A384C90EF60A" name="mobil_dealer_FK">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>8383BB6D-FDFA-4F5F-E797-51352E905355</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1EA87D20-84F9-3E05-441A-ED488CD7AED9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

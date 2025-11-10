@@ -1,0 +1,6 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.logical.LogicalDesign>
+   <object objectType="Entity" objectID="46D4D1A4-02F4-E64D-E714-3FBD6B0D241C" name="dealer" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="E9109405-13A0-AFAD-4C93-4D0CC8B37E01" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="79B3883A-4C33-D523-E8E0-A46B680721E3" name="mobil" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="E9109405-13A0-AFAD-4C93-4D0CC8B37E01" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Relation" objectID="8383BB6D-FDFA-4F5F-E797-51352E905355" name="Relation_1" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Relation" propertyParentId="E9109405-13A0-AFAD-4C93-4D0CC8B37E01" propertySourceId="46D4D1A4-02F4-E64D-E714-3FBD6B0D241C" propertyTargetId="79B3883A-4C33-D523-E8E0-A46B680721E3"/>
+</oracle.dbtools.crest.model.design.logical.LogicalDesign>

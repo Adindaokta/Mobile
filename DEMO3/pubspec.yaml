@@ -1,0 +1,19 @@
+name: demo3
+description: A new Flutter project.
+
+# TAMBAHKAN ATAU PERBAIKI BAGIAN INI
+environment:
+  sdk: ">=3.0.0 <4.0.0" 
+  flutter: ">=3.13.0" # Opsional, tetapi baik untuk kompatibilitas Flutter
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # DEPENDENSI UNTUK EKSPERIMEN
+  get: ^4.6.6
+  http: ^1.1.0
+  dio: ^5.4.0
+  # ... (dependensi lain jika ada)
+
+# ... (bagian dev_dependencies, flutter, assets, dll.)

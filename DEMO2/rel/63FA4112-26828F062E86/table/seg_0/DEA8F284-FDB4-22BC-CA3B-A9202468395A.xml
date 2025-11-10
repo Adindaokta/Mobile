@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DEA8F284-FDB4-22BC-CA3B-A9202468395A" name="dealer">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>46D4D1A4-02F4-E64D-E714-3FBD6B0D241C</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_dealer" id="D974BDDC-18E4-1BAA-0E14-3073DFD82A49">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>AA75B58D-27D3-ACC5-C3B9-E8B8D1948C77</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nama_dealer" id="D3C80405-7E24-8531-1D12-BEED25BCF777">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>97081D60-51A6-CE5D-4E36-7DE79F456055</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="lokasi" id="100194BB-1074-2584-9084-BDFB15C1C66D">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>05ACD498-905E-A63D-69EB-04E067747016</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E16F61A2-25F5-ED6D-C4DA-F52DD03965BD" name="dealer_PK">
+<createdBy>ADINDA OKTA</createdBy>
+<createdTime>2025-03-14 01:02:07 UTC</createdTime>
+<generatorID>26CBF2FA-6C4C-1A8B-6F16-7928B3C305F1</generatorID>
+<ownerDesignName>Modul 2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D974BDDC-18E4-1BAA-0E14-3073DFD82A49"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
